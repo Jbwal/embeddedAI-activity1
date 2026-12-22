@@ -1,0 +1,105 @@
+Reglages : eta=0.3 graine=42
+Image MNIST numero : 0
+Label reel : 5
+
+                                                        
+                                                        
+                                                        
+                                                        
+                                                        
+                                  ####  ######          
+                      ########################          
+                ####################                    
+                ####################                    
+                  ##  ######      ##                    
+                      ####                              
+                      ######                            
+                        ####                            
+                          ######                        
+                            ######                      
+                              ########                  
+                                  ######                
+                                  ######                
+                              ##########                
+                          ##############                
+                        ############                    
+                    ############                        
+              ##############                            
+          ################                              
+        ##############                                  
+                                                        
+                                                        
+                                                        
+
+Vecteur cible :
+0 0 0 0 0 1 0 0 0 0 
+Initialisation du reseau terminee.
+W1[0][0] = -0.033324
+W2[0][0] = -0.071061
+b1[0] = 0.000000
+b2[0] = 0.000000
+
+Scores du reseau :
+Chiffre 0 : 0.524608
+Chiffre 1 : 0.449144
+Chiffre 2 : 0.580639
+Chiffre 3 : 0.497771
+Chiffre 4 : 0.452040
+Chiffre 5 : 0.471181
+Chiffre 6 : 0.533835
+Chiffre 7 : 0.530433
+Chiffre 8 : 0.464774
+Chiffre 9 : 0.678070
+
+Prediction : 9
+Label reel : 5
+
+--- TEST RESEAU 2-2-2 ---
+Couche cachee : 0.60348326 0.55724788
+Sortie : 0.59852439 0.60074437
+Loss : 0.26103821
+
+Poids apres apprentissage :
+W1:
+0.19954127 0.39926603
+0.30006179 0.10009887
+W2:
+0.20582192 0.50537586
+0.39130449 0.29197070
+b1 : -0.00091747 0.00012359
+b2 : 0.00964718 -0.01440889
+
+===== DEBUT ENTRAINEMENT MNIST =====
+
+Epoque 1/5
+Train      - Loss: 0.085833 | Accuracy: 90.24%
+Validation - Loss: 0.095140 | Accuracy: 89.90%
+Nouveau meilleur modele !
+
+Epoque 2/5
+Train      - Loss: 0.062592 | Accuracy: 92.80%
+Validation - Loss: 0.081147 | Accuracy: 90.10%
+Nouveau meilleur modele !
+
+Epoque 3/5
+Train      - Loss: 0.042841 | Accuracy: 95.10%
+Validation - Loss: 0.067153 | Accuracy: 92.40%
+Nouveau meilleur modele !
+
+Epoque 4/5
+Train      - Loss: 0.042012 | Accuracy: 95.16%
+Validation - Loss: 0.069714 | Accuracy: 92.10%
+
+Epoque 5/5
+Train      - Loss: 0.028903 | Accuracy: 96.78%
+Validation - Loss: 0.058213 | Accuracy: 93.30%
+Nouveau meilleur modele !
+
+Poids exportes puis relus a l'identique : resultats/poids_eta0.3_graine42.bin
+
+Meilleure loss validation : 0.058213
+
+===== EVALUATION FINALE MNIST =====
+Test Loss     : 0.059533
+Test Accuracy : 92.88%
+===== FIN ENTRAINEMENT MNIST =====
